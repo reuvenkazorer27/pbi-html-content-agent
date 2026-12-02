@@ -207,7 +207,7 @@ Through pull requests only; see [`CONTRIBUTING.md`](CONTRIBUTING.md). Every chan
 This kit is built on other people's work. Thank you to:
 
 - **[HTML Content](https://html-content.com)** by **Daniel Marsh-Patrick** ([source](https://github.com/dm-p/powerbi-visuals-html-content), MIT). This free Power BI custom visual renders every card the kit builds. It is not bundled here; Desktop downloads it from AppSource.
-- **[Kubai Icons](https://github.com/kubai087/kubai-icons)** (MIT) for the 12 SVGs in `library/icons/`. The license is kept in `library/icons/LICENSE-MIT-kubai`.
+- **[Kubai Icons](https://github.com/kubai087/kubai-icons)** (MIT) for the 36 SVGs in `library/icons/`. The license is kept in `library/icons/LICENSE-MIT-kubai`.
 - **[Uiverse.io](https://uiverse.io)** ([uiverse-io/galaxy](https://github.com/uiverse-io/galaxy), MIT, © 2023 Uiverse.io) for optional textures, surfaces and chip shapes. `tools/pbip-html-pipeline/uiverse.py` fetches them on demand and keeps each element's author comment, so credit stays with each author.
 - **Gus Bavia** inspired the motion-design build (`skills/motion-design-dashboards/`). The design languages and code in the kit are its own.
 - **[motion2code](https://github.com/lovisdotio/motion2code)** by lovisdotio (MIT). Its seekable page contract is the input format of `tools/motion-bake/`.
