@@ -32,5 +32,8 @@
 - `examples/kpi-with-icon.dax` - full KPI card with an inline icon (double quotes doubled for DAX).
 - Rendering proof: KPI cards with the icons in the harness (tested in a browser only, not in Power BI).
 
+## Expansion (2 Dec 2026)
+24 more icons from `kubai-icons-static` 0.21.0 (npm, MIT, same copyright notice as the shipped LICENSE-MIT-kubai): wallet, credit-card, receipt, piggy-bank, shopping-cart, package, truck, factory, chart-bar, chart-pie, trending-up, trending-down, user-check, briefcase, clock, hourglass, circle-check, circle-x, bell, trophy, layout-dashboard, settings, home, file-text. Chosen for common KPI topics (finance, sales, operations, HR, service levels) and side-menu entries. Checked: no `<script>`, event handlers, `href`/`src`, `<image>` or `<foreignObject>`; no id shared between two icons; all 36 rendered in headless Chromium (`library/icons/preview.png`) - browser only, not in Power BI.
+
 ## Conclusion
 The tool is verified, free, and the icons are under MIT - within the user's licensing rules. No sign-up, payment or data upload needed. The embedding was done at the level of the static icons (MIT), not at the level of the Skill (source-available) - so there is no licensing constraint at all on the folder.
