@@ -1,0 +1,106 @@
+{
+ "bridge.py": {
+  "comments": 20,
+  "excuses": 0
+ },
+ "component_lab_example.py": {
+  "comments": 5,
+  "excuses": 0
+ },
+ "components.py": {
+  "comments": 34,
+  "excuses": 0
+ },
+ "config.py": {
+  "comments": 10,
+  "excuses": 0
+ },
+ "fitcheck.mjs": {
+  "comments": 16,
+  "excuses": 0
+ },
+ "fitjs.py": {
+  "comments": 4,
+  "excuses": 0
+ },
+ "gen_pbip.py": {
+  "comments": 46,
+  "excuses": 0
+ },
+ "gen_preview.py": {
+  "comments": 3,
+  "excuses": 0
+ },
+ "gen_query.py": {
+  "comments": 0,
+  "excuses": 0
+ },
+ "labels.py": {
+  "comments": 11,
+  "excuses": 0
+ },
+ "layout_check.py": {
+  "comments": 4,
+  "excuses": 0
+ },
+ "logo.py": {
+  "comments": 37,
+  "excuses": 0
+ },
+ "make_sales_data.py": {
+  "comments": 0,
+  "excuses": 0
+ },
+ "measures_example_projects.py": {
+  "comments": 39,
+  "excuses": 0
+ },
+ "measures_example_sales.py": {
+  "comments": 16,
+  "excuses": 0
+ },
+ "motion_frames.mjs": {
+  "comments": 3,
+  "excuses": 0
+ },
+ "page_check.py": {
+  "comments": 1,
+  "excuses": 0
+ },
+ "page_kit.py": {
+  "comments": 6,
+  "excuses": 0
+ },
+ "palette.py": {
+  "comments": 29,
+  "excuses": 0
+ },
+ "regress.py": {
+  "comments": 1,
+  "excuses": 0
+ },
+ "stress.py": {
+  "comments": 13,
+  "excuses": 0
+ },
+ "style_check.py": {
+  "comments": 3,
+  "excuses": 0
+ },
+ "styles.py": {
+  "comments": 23,
+  "excuses": 0
+ },
+ "uiverse.py": {
+  "comments": 1,
+  "excuses": 0
+ },
+ "usage.py": {
+  "comments": 0,
+  "excuses": 0
+ },
+ "versions.py": {
+  "comments": 9,
+  "excuses": 0
+ }
+}
