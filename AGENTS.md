@@ -23,6 +23,7 @@ Read this file, then **`reference/design-system.md`** (measured rules: fit, type
 | Page navigation | Only when the user asks for several pages: native buttons / page navigator | A dashboard is one page by default. |
 | Other native visuals | Only if the user names a built-in visual for a region | Say so in the deliverable. |
 | Verification | `tools/pbip-html-pipeline/` - live DAX, exact-size fit + WCAG contrast + stress gates, then Apply external changes + Refresh + a Desktop screenshot | Nothing is "done" without the Desktop screenshot. |
+| Tool usage and comments | `python -I tools/pbip-html-pipeline/usage.py [tool]` prints how to run a tool; `comment_check.py` fails when comments grow | Run `usage.py` instead of opening a tool's source. A rule goes into a gate or an error message, not a comment. |
 
 Do not put a "Built on HTML Content" (or any tool) label on the dashboard: the deliverable states the basis, the page does not.
 
