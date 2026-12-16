@@ -1,0 +1,12 @@
+{
+  "name": "three-scene",
+  "private": true,
+  "description": "3D scene builder for the HTML Content visual (Regular edition): a trimmed three.js bundle and a data-driven runtime.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "three": "^0.180.0"
+  }
+}

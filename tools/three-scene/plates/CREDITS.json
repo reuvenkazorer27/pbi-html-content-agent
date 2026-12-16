@@ -1,0 +1,37 @@
+{
+ "burj": {
+  "file": "Skyline-Dubai-2010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline-Dubai-2010.jpg",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "artist": "Nepenthes"
+ },
+ "gherkin": {
+  "file": "30 St Mary Axe (Swiss Re Building) and St Andrew Undershaft church.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:30_St_Mary_Axe_(Swiss_Re_Building)_and_St_Andrew_Undershaft_church.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Carlos Delgado"
+ },
+ "emirates": {
+  "file": "London_Emirates_Stadium_arsenal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "artist": "Arne Müseler"
+ },
+ "msg": {
+  "file": "Madison_Square_Garden_(MSG)_-_Full_(48124330357).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Madison_Square_Garden_(MSG)_-_Full_(48124330357).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Ajay Suresh from New York, NY, USA"
+ },
+ "berlin": {
+  "file": "Berlin_Hauptbahnhof_Ostseite_HDR.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Berlin_Hauptbahnhof_Ostseite_HDR.jpg",
+  "license": "CC BY 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+  "artist": "Ansgar Koreng"
+ }
+}
